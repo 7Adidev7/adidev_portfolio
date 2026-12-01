@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adi Dev S | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .institution-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        .institution-image img.college-img {
+            object-position: center 45%;
+        }
+
+        /* CONTACT ME BUTTONS */
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 10px;
+        }
+
+        .contact-links a {
+            display: inline-block;
+            background-color: var(--primary);
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 12px 26px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px var(--shadow);
+            transition: transform 0.25s ease, background-color 0.25s ease,
+                        box-shadow 0.25s ease, color 0.25s ease;
+        }
+
+        .contact-links a:hover {
+            background-color: #023e8a;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px var(--shadow);
+        }
+
+        body.dark-mode .contact-links a {
+            color: #0b1220;
+        }
+
+        body.dark-mode .contact-links a:hover {
+            background-color: #0284c7;
+            color: #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2 class="logo">Portfolio.AdiDev</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Dark Mode Toggle -->
+            <button id="theme-toggle" class="theme-btn"
+                    type="button" aria-pressed="false">
+                🌙 Dark Mode
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- Home / About Section -->
+    <section id="home">
+
+        <div id="about" class="about-container">
+
+            <img src="11.png"
+                 alt="Adi Dev S"
+                 class="profile-img">
+
+            <div class="about-text">
+
+                <h1>Hello, I'm <span>Adi Dev S</span></h1>
+
+                <h3>BCA Data Science Student</h3>
+
+                <p>
+                    I am an undergraduate student passionate about
+                    technology, programming and data science.
+                    I enjoy learning new skills and exploring
+                    innovative technologies.
+                </p>
+
+                <a href="#contact" class="main-btn">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education">
+
+        <h1 class="heading">My Education</h1>
+
+        <p class="section-description">
+            My academic journey and educational background.
+        </p>
+
+        <div class="card-container">
+
+            <!-- School Card -->
+            <div class="card education-card">
+
+                <a href="https://payyanur.kvs.ac.in/en/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="institution-image">
+
+                    <img src="WhatsApp Image 2026-11-20 at 11.18.57 PM.jpeg"
+                         alt="Kendriya Vidyalaya Payyanur">
+
+                </a>
+
+                <h2>School Education</h2>
+
+                <p>Kendriya Vidyalaya Payyanur</p>
+
+                <p>Higher Secondary Education</p>
+
+                <span class="card-hint">
+                    Click the image to visit the institution →
+                </span>
+
+            </div>
+
+
+            <!-- College Card -->
+            <div class="card education-card">
+
+                <a href="https://www.amrita.edu/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="institution-image">
+
+                    <img src="Screenshot 2026-11-20 225447.png"
+                         onerror="this.onerror=null; this.src='Screenshot 2026-11-20 225447.jpg';"
+                         alt="Amrita Vishwa Vidyapeetham"
+                         class="college-img">
+
+                </a>
+
+                <h2>College Education</h2>
+
+                <p>Amrita Vishwa Vidyapeetham</p>
+
+                <p>Bachelor of Computer Applications</p>
+
+                <p>Specialization: Data Science</p>
+
+                <span class="card-hint">
+                    Click the image to visit the institution →
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+
+        <h1 class="heading">My Certifications</h1>
+
+        <p class="section-description">
+            Courses and certifications I have completed.
+        </p>
+
+        <div class="card-container">
+
+            <!-- Certificate 1: NPTEL Python -->
+            <div class="card certificate-card">
+
+                <div class="certificate-icon">🐍</div>
+
+                <h2>The Joy of Computing Using Python</h2>
+
+                <p class="cert-issuer">NPTEL – IIT Madras (Elite)</p>
+
+                <p class="cert-meta">Score: 75% • Jul–Oct 2026 (12 Weeks)</p>
+
+                <a href="NOC26CS136S1260600718 (1).pdf"
+                   download
+                   class="download-btn">
+                    ⬇ Download Certificate
+                </a>
+
+            </div>
+
+
+            <!-- Certificate 2: Scaler Java -->
+            <div class="card certificate-card">
+
+                <div class="certificate-icon">☕</div>
+
+                <h2>Java Course – Mastering the Fundamentals</h2>
+
+                <p class="cert-issuer">Scaler Topics</p>
+
+                <p class="cert-meta">12 Modules • 9 Challenges • Apr 2026</p>
+
+                <a href="Java sclar certification.png"
+                   download
+                   class="download-btn">
+                    ⬇ Download Certificate
+                </a>
+
+            </div>
+
+
+            <!-- Certificate 3: Cisco JavaScript -->
+            <div class="card certificate-card">
+
+                <div class="certificate-icon">⚡</div>
+
+                <h2>JavaScript Essentials 1</h2>
+
+                <p class="cert-issuer">Cisco Networking Academy (JS Institute)</p>
+
+                <p class="cert-meta">Completed: 29 Nov 2026</p>
+
+                <a href="JavaScript_Essentials_1_certificate_adidevs659-gmail-com_651b246c-10fa-491a-b1e5-2e1f4e654098.pdf"
+                   download
+                   class="download-btn">
+                    ⬇ Download Certificate
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h1 class="heading">Contact Me</h1>
+
+        <p class="section-description">
+            Feel free to connect with me through the following platforms.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:adidevs659@gmail.com">
+                Gmail
+            </a>
+
+            <a href="https://github.com/7Adidev7"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/adi-dev-s-5b983634a"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Adi Dev S | Personal Portfolio</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
